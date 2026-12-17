@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin | The Crazy Artist</title>
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap nv"><span class="brand"><img src="images/logo.png" alt="">Admin Dashboard</span><button class="sm" id="out" style="display:none">Sign out</button></div></header>
+<main class="wrap" style="padding-top:28px;padding-bottom:64px">
+<div id="login" style="max-width:420px;margin:30px auto"><h1 class="d" style="font-size:36px;margin-bottom:16px">Admin login</h1>
+<label for="em">Email</label><input id="em" type="email" autocomplete="username">
+<label for="pw" style="margin-top:12px">Password</label><input id="pw" type="password" autocomplete="current-password">
+<p class="err" id="le"></p><button class="go" id="li">Sign in</button></div>
+<div id="app" style="display:none"><div class="stats" id="stats"></div>
+<div class="row" style="align-items:center"><label for="fl" style="margin:0">Show</label><select id="fl" style="max-width:220px"><option value="">All orders</option><option>new</option><option>confirmed</option><option>packed</option><option>shipped</option><option>delivered</option><option>cancelled</option></select></div>
+<div id="list"></div></div>
+<p class="err" id="ge"></p>
+</main>
+<script src="data.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
